@@ -47,6 +47,7 @@
   --color-text-muted: #8791a5;
 
   --color-background: #07090e;
+  --color-background-header: #07090e;
   --color-background-muted: #3f4144;
   --color-accent: #8fb0ff;
   --color-accent-glow: rgba(100, 140, 255, 0.15);
@@ -164,7 +165,7 @@ header {
   left: 0;
   right: 0;
   z-index: 20;
-  background: var(--color-background);
+  background: var(--color-background-header);
   border-bottom: 1px solid transparent;
   transition: background-color 0.45s, border-color 0.45s, transform 0.5s;
 }
