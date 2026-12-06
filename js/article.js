@@ -96,5 +96,35 @@ window.addEventListener("scroll", () => {
 const images = document.getElementsByName("img")
 
 images.forEach(image => {
-    console.log(image)
+  console.log(image)
 })
+
+
+function setNext() {
+  const currentTitle = document.querySelector(".article-title").textContent;
+
+  for (let index = 0; index < PROJECTS.length; index++) {
+    const project = PROJECTS[index];
+
+    console.log(currentTitle)
+    console.log(project.title)
+
+    if (project.title !== currentTitle) {
+      continue;
+    }
+    console.log("hdsahudasi")
+
+    let nextProject = PROJECTS[index + 1];
+
+    if (!nextProject) {
+      nextProject = PROJECTS[0]
+    }
+
+    document.querySelector(".next-project").href = nextProject.article_url;
+    document.querySelector(".next-project h3").textContent = nextProject.title;
+    document.querySelector(".next-project p").textContent = nextProject.subtitle;
+    return;
+  }
+}
+
+setNext()

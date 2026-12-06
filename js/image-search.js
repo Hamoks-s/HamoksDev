@@ -1,4 +1,4 @@
-// WARNING: this file is fully ai generated
+// WARNING: this file is fully ai generated, be aware that the code might be an ai slop
 
 // image viewer (lightbox), every image in the cover and in the article content opens in it
 // to add a new image to it just put the image in the article, nothing else needs to be done

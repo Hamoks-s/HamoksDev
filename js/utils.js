@@ -1,5 +1,7 @@
 function headerLinksActive(type){
+    
     const headerLinks = document.querySelectorAll("nav a")
+
     headerLinks.forEach(link => { 
         link.classList = ""
         if (type == "projects" && link.ariaLabel == "projects"){
