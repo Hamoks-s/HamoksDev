@@ -106,13 +106,9 @@ function setNext() {
   for (let index = 0; index < PROJECTS.length; index++) {
     const project = PROJECTS[index];
 
-    console.log(currentTitle)
-    console.log(project.title)
-
     if (project.title !== currentTitle) {
       continue;
     }
-    console.log("hdsahudasi")
 
     let nextProject = PROJECTS[index + 1];
 
